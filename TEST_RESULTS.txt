@@ -1,0 +1,5 @@
+Automated test command: python -m unittest -v test_agent.py
+Result: 3 tests passed.
+- Matching item scores higher than unrelated item: PASS
+- Matching category and colour appear in explanation: PASS
+- Agent sorts candidates in descending score order: PASS
